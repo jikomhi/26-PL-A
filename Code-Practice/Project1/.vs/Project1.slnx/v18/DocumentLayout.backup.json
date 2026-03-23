@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jikom\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uD55C\uC131\uB300\\2\uD559\uB144 1\uD559\uAE30\\\uD504\uB85C\uADF8\uB798\uBC0D\uC5B8\uC5B4\uB860\\Code-Practice\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89BAEA5C-4EB8-4878-A147-3E6BD81BD20D}|Project1.vcxproj|C:\\Users\\jikom\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uD55C\uC131\uB300\\2\uD559\uB144 1\uD559\uAE30\\\uD504\uB85C\uADF8\uB798\uBC0D\uC5B8\uC5B4\uB860\\Code-Practice\\Project1\\a.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{89BAEA5C-4EB8-4878-A147-3E6BD81BD20D}|Project1.vcxproj|solutionrelative:a.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "a.c",
+              "DocumentMoniker": "C:\\Users\\jikom\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uD55C\uC131\uB300\\2\uD559\uB144 1\uD559\uAE30\\\uD504\uB85C\uADF8\uB798\uBC0D\uC5B8\uC5B4\uB860\\Code-Practice\\Project1\\a.c",
+              "RelativeDocumentMoniker": "a.c",
+              "ToolTip": "C:\\Users\\jikom\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uD55C\uC131\uB300\\2\uD559\uB144 1\uD559\uAE30\\\uD504\uB85C\uADF8\uB798\uBC0D\uC5B8\uC5B4\uB860\\Code-Practice\\Project1\\a.c",
+              "RelativeToolTip": "a.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-11T07:47:45.773Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
